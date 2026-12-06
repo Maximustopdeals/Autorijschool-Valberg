@@ -1,3 +1,5 @@
+/* eslint-disable @next/next/no-img-element -- Eigen WebP-srcSet met vooraf geoptimaliseerde afbeeldingsformaten. */
+
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import CtaBand from '@/components/CtaBand';
@@ -76,7 +78,6 @@ export default function GeslaagdenPage() {
       <section className="py-14 sm:py-20" aria-label="Foto's van geslaagden">
         <div className="container-site">
           <GeslaagdenCarousel />
-
           {/* Fotogrid — nieuwste geslaagden bovenaan */}
           <div className="mt-14 grid grid-cols-2 gap-5 md:grid-cols-3 lg:grid-cols-4">
             {[...geslaagden].reverse().map((g) => (

@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import { site, nav } from '@/lib/site';
 import { services, regions } from '@/lib/content';
@@ -10,7 +11,7 @@ export default function Footer() {
         {/* Merk & intro */}
         <div>
           <Link href="/" aria-label="Autorijschool Valberg - homepage">
-            <img
+            <Image
               src="/images/logo-288.png"
               width={288}
               height={96}

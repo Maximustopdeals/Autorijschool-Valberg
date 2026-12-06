@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element -- Eigen WebP-srcSet met vooraf geoptimaliseerde afbeeldingsformaten. */
 'use client';
 
 import { useRef, useState, useEffect } from 'react';

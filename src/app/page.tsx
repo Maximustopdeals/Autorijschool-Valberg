@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element -- Eigen WebP-srcSet met vooraf geoptimaliseerde afbeeldingsformaten. */
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { site } from '@/lib/site';

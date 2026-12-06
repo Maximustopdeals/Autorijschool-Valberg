@@ -1,14 +1,16 @@
+/* eslint-disable @next/next/no-img-element -- Eigen WebP-srcSet met vooraf geoptimaliseerde afbeeldingsformaten. */
+
 type Props = {
-  base: string; // bijv. '/images/hero-lesauto' (zonder extensie/maat)
-  widths: number[]; // beschikbare breedtes, bijv. [768, 1200, 1920]
-  heightFor: (w: number) => number; // hoogte per breedte (tegen CLS)
+  base: string;
+  widths: number[];
+  heightFor: (w: number) => number;
   alt: string;
   sizes?: string;
   className?: string;
-  priority?: boolean; // true voor LCP-beeld (hero), anders lazy
+  priority?: boolean;
 };
 
-// Geoptimaliseerde responsive afbeelding: WebP srcset, vaste afmetingen (geen CLS),
+// Geoptimaliseerde responsive afbeelding: WebP srcSet, vaste afmetingen (geen CLS),
 // lazy loading voor niet-kritieke beelden en hoge prioriteit voor de hero (LCP).
 export default function ResponsiveImage({
   base,
