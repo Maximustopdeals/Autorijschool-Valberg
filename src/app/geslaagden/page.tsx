@@ -9,7 +9,7 @@ import { geslaagden } from '@/lib/content';
 export const metadata: Metadata = {
   title: 'Geslaagde leerlingen | Autorijschool Valberg Valkenburg',
   description:
-    'Bekijk de foto\'s van onze geslaagde leerlingen bij Autorijschool Valberg in Valkenburg. Honderden bestuurders haalden bij ons hun rijbewijs — jij kunt de volgende zijn!',
+    'Bekijk de foto\'s van onze geslaagde leerlingen bij Autorijschool Valberg in Valkenburg. Honderden bestuurders haalden bij ons hun rijbewijs. Jij kunt de volgende zijn!',
   alternates: { canonical: '/geslaagden/' },
 };
 
@@ -78,7 +78,7 @@ export default function GeslaagdenPage() {
       <section className="py-14 sm:py-20" aria-label="Foto's van geslaagden">
         <div className="container-site">
           <GeslaagdenCarousel />
-          {/* Fotogrid — nieuwste geslaagden bovenaan */}
+          {/* Fotogrid met de nieuwste geslaagden bovenaan */}
           <div className="mt-14 grid grid-cols-2 gap-5 md:grid-cols-3 lg:grid-cols-4">
             {[...geslaagden].reverse().map((g) => (
               <figure

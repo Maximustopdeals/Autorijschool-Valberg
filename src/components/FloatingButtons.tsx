@@ -15,7 +15,7 @@ export default function FloatingButtons() {
 
   return (
     <>
-      {/* BackToTop — linksonder */}
+      {/* BackToTop: linksonder */}
       <div className="fixed bottom-6 left-5 z-40">
         {showTop && (
           <button
@@ -41,7 +41,7 @@ export default function FloatingButtons() {
         )}
       </div>
 
-      {/* WhatsApp — rechtsonder */}
+      {/* WhatsApp: rechtsonder */}
       <div className="fixed bottom-6 right-5 z-40">
         <a
           href={site.whatsapp}

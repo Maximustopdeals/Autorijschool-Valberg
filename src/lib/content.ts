@@ -1,9 +1,9 @@
-// Contentdata — hier voeg je eenvoudig nieuwe pakketten, FAQ's of geslaagden-foto's toe
+// Contentdata: hier voeg je eenvoudig nieuwe pakketten, FAQ's of geslaagdenfoto's toe
 
 export const packages = [
   {
     name: 'Losse les',
-    price: '€ 60,-',
+    price: '€ 65,-',
     per: 'per les van 60 minuten',
     features: [
       'Flexibel per les betalen',
@@ -15,12 +15,12 @@ export const packages = [
   },
   {
     name: 'Basis Pakket',
-    price: '€ 1.650,-',
+    price: '€ 1.850,-',
     per: '20 lessen + TTT + praktijkexamen',
     features: [
       '20 rijlessen van 60 minuten',
       'Inclusief CBR praktijkexamen',
-      'Persoonlijke leerlingvolgsysteem',
+      'Persoonlijk leerlingvolgsysteem',
       'Tussentijdse toets ter voorbereiding',
       'Gratis theorieondersteuning',
     ],
@@ -28,12 +28,12 @@ export const packages = [
   },
   {
     name: 'Standaard Pakket',
-    price: '€ 2.225,-',
+    price: '€ 2.450,-',
     per: '30 lessen + TTT + praktijkexamen',
     features: [
       '30 rijlessen van 60 minuten',
       'Inclusief CBR praktijkexamen',
-      'Persoonlijke leerlingvolgsysteem',
+      'Persoonlijk leerlingvolgsysteem',
       'Tussentijdse toets ter voorbereiding',
       'Gratis theorieondersteuning',
       'Meest gekozen door onze leerlingen',
@@ -42,12 +42,12 @@ export const packages = [
   },
   {
     name: 'Premium Pakket',
-    price: '€ 2.750,-',
+    price: '€ 2.975,-',
     per: '40 lessen + TTT + praktijkexamen',
     features: [
       '40 rijlessen van 60 minuten',
       'Inclusief CBR praktijkexamen',
-      'Persoonlijke leerlingvolgsysteem',
+      'Persoonlijk leerlingvolgsysteem',
       'Tussentijdse toets ter voorbereiding',
       'Gratis theorieondersteuning',
       'Extra rust en zekerheid voor het examen',
@@ -67,7 +67,7 @@ export const faqs = [
   },
   {
     q: 'Wat kost een rijbewijs bij Autorijschool Valberg?',
-    a: 'Een losse les kost € 60,- per uur. Onze pakketten beginnen bij € 1.650,- voor 20 lessen inclusief praktijkexamen. Het meest gekozen Standaard Pakket kost € 2.225,- voor 30 lessen inclusief praktijkexamen. Bekijk alle tarieven en pakketten op onze tarievenpagina.',
+    a: 'Een losse rijles van 60 minuten kost € 65,-. Het Basis Pakket met 20 lessen kost € 1.850,-, het Standaard Pakket met 30 lessen € 2.450,- en het Premium Pakket met 40 lessen € 2.975,-. Alle pakketten zijn inclusief tussentijdse toets en CBR-praktijkexamen. Heeft u zich vóór 1 januari 2027 voor een lespakket aangemeld, dan blijft de oude pakketprijs voor u gelden. Bekijk alle actuele tarieven op onze tarievenpagina.',
   },
   {
     q: 'Kan ik in termijnen betalen?',
@@ -109,12 +109,12 @@ export const faqs = [
 
 // De 3 uitgelichte blokken op de homepagina (sectie geslaagden)
 export const homeGeslaagden = [
-  { src: '/images/home-geslaagd-1', alt: 'Geslaagde cursist van Autorijschool Valberg bij de lesauto', caption: 'Weer een cursist geslaagd — gefeliciteerd!' },
+  { src: '/images/home-geslaagd-1', alt: 'Geslaagde cursist van Autorijschool Valberg bij de lesauto', caption: 'Weer een cursist geslaagd. Gefeliciteerd!' },
   { src: '/images/home-geslaagd-2', alt: 'Trotse geslaagde leerling na het praktijkexamen bij rijschool Valberg', caption: 'Van proefles tot rijbewijs' },
-  { src: '/images/home-geslaagd-3', alt: 'Kyra Notermans geslaagd voor haar rijbewijs bij Autorijschool Valberg', caption: 'Kyra — geslaagd en de weg op!' },
+  { src: '/images/home-geslaagd-3', alt: 'Kyra Notermans geslaagd voor haar rijbewijs bij Autorijschool Valberg', caption: 'Kyra is geslaagd en kan de weg op!' },
 ] as const;
 
-// Geslaagden-foto's — voeg hier eenvoudig een nieuwe foto toe:
+// Geslaagdenfoto's: voeg hier eenvoudig een nieuwe foto toe:
 // 1. Zet de foto als WebP op twee breedtes (800 en 480) in /public/images
 //    bijv. geslaagd-40-800.webp en geslaagd-40-480.webp
 // 2. Voeg hieronder een regel toe met src (zonder maat/extensie), alt-tekst en caption
@@ -124,9 +124,9 @@ export const geslaagden = [
   { src: '/images/geslaagd-4', alt: 'Geslaagde kandidaat naast de lesauto van Autorijschool Valberg in Valkenburg', caption: 'Van eerste les tot rijbewijs' },
   { src: '/images/geslaagd-5', alt: 'Blije geslaagde cursist bij de lesauto voor het examencentrum', caption: 'Op naar de open weg' },
   { src: '/images/geslaagd-6', alt: 'Geslaagde leerling toont vreugde na het praktijkexamen', caption: 'Geslaagd met een glimlach' },
-  { src: '/images/geslaagd-7', alt: 'Kayli is geslaagd voor haar rijbewijs en staat bij de lesauto', caption: 'Kayli — geslaagd en klaar voor de open weg' },
-  { src: '/images/geslaagd-8', alt: 'Jonathan is in één keer geslaagd voor zijn praktijkexamen', caption: 'Jonathan — in één keer geslaagd' },
-  { src: '/images/geslaagd-9', alt: 'Kyra Notermans geslaagd bij Autorijschool Valberg', caption: 'Kyra — rijbewijs in de pocket' },
+  { src: '/images/geslaagd-7', alt: 'Kayli is geslaagd voor haar rijbewijs en staat bij de lesauto', caption: 'Kayli is geslaagd en klaar voor de open weg' },
+  { src: '/images/geslaagd-8', alt: 'Jonathan is in één keer geslaagd voor zijn praktijkexamen', caption: 'Jonathan is in één keer geslaagd' },
+  { src: '/images/geslaagd-9', alt: 'Kyra Notermans geslaagd bij Autorijschool Valberg', caption: 'Kyra heeft haar rijbewijs in de pocket' },
   { src: '/images/geslaagd-10', alt: 'Weer een cursist geslaagd bij Autorijschool Valberg in Valkenburg', caption: 'Weer een cursist geslaagd' },
   { src: '/images/geslaagd-12', alt: 'Trotse geslaagde kandidaat bij de lesauto van rijschool Valberg', caption: 'Trots op onze geslaagden' },
   { src: '/images/geslaagd-13', alt: 'Blije leerling na een geslaagd praktijkexamen in Maastricht', caption: 'Geslaagd bij het CBR Maastricht' },
@@ -135,7 +135,7 @@ export const geslaagden = [
   { src: '/images/geslaagd-16', alt: 'Geslaagde kandidaat na een succesvol rijexamen', caption: 'Weer een geslaagd examen' },
   { src: '/images/geslaagd-17', alt: 'Geslaagde leerling van Autorijschool Valberg in het Geuldal', caption: 'Geslaagd in het Geuldal' },
   { src: '/images/geslaagd-18', alt: 'Nieuwe bestuurder na het behalen van het rijbewijs bij Valberg', caption: 'Een nieuwe bestuurder erbij' },
-  { src: '/images/geslaagd-19', alt: 'Geslaagde cursist naast de Valberg lesauto', caption: 'Geslaagd — gefeliciteerd!' },
+  { src: '/images/geslaagd-19', alt: 'Geslaagde cursist naast de Valberg lesauto', caption: 'Geslaagd. Gefeliciteerd!' },
   { src: '/images/geslaagd-20', alt: 'Trotse leerling na het praktijkexamen bij rijschool Valberg', caption: 'Trots op dit resultaat' },
   { src: '/images/geslaagd-21', alt: 'Geslaagde kandidaat met de instructeur van Autorijschool Valberg', caption: 'Samen naar het rijbewijs' },
   { src: '/images/geslaagd-22', alt: 'Leerling viert het behalen van het rijbewijs bij de lesauto', caption: 'Feest na het examen' },
@@ -154,9 +154,9 @@ export const geslaagden = [
   { src: '/images/geslaagd-35', alt: 'Leerling geslaagd voor het autorijbewijs bij rijschool Valberg', caption: 'Autorijbewijs gehaald' },
   { src: '/images/geslaagd-36', alt: 'Trotse geslaagde kandidaat na de rijopleiding', caption: 'Klaar voor de weg' },
   { src: '/images/geslaagd-37', alt: 'Geslaagde leerling na examen bij CBR Maastricht', caption: 'Geslaagd in Maastricht' },
-  { src: '/images/geslaagd-38', alt: 'Jasper geslaagd bij Autorijschool Valberg', caption: 'Jasper — geslaagd!' },
+  { src: '/images/geslaagd-38', alt: 'Jasper geslaagd bij Autorijschool Valberg', caption: 'Jasper is geslaagd!' },
   { src: '/images/geslaagd-39', alt: 'Weer een cursist geslaagd bij Autorijschool Valberg', caption: 'Weer een cursist geslaagd' },
-  { src: '/images/geslaagd-40', alt: 'Sten van der Loo geslaagd voor zijn rijbewijs bij Autorijschool Valberg', caption: 'Sten van der Loo — in één keer geslaagd!' },
+  { src: '/images/geslaagd-40', alt: 'Sten van der Loo geslaagd voor zijn rijbewijs bij Autorijschool Valberg', caption: 'Sten van der Loo is in één keer geslaagd!' },
 ] as const;
 
 export const services = [
@@ -175,7 +175,7 @@ export const services = [
   {
     title: 'Opfriscursus',
     href: '/opfriscursus/',
-    text: 'Voor bestuurders met rijbewijs die hun rijvaardigheid, veiligheid en zelfvertrouwen willen vergroten — van parkeren tot snelwegrijden.',
+    text: 'Voor bestuurders met rijbewijs die hun rijvaardigheid, veiligheid en zelfvertrouwen willen vergroten. Van parkeren tot snelwegrijden.',
     points: ['Defensief rijden', 'Parkeertechnieken', 'Navigatie en snelweg'],
   },
   {
@@ -188,7 +188,7 @@ export const services = [
 
 export const regions = [
   { name: 'Valkenburg', href: '/rijlessen/', text: 'Onze thuisbasis: lessen vanuit het hart van het Geuldal.' },
-  { name: 'Maastricht', href: '/rijschool-maastricht/', text: 'Rijles in Maastricht en examen training rond CBR Geusselt.' },
+  { name: 'Maastricht', href: '/rijschool-maastricht/', text: 'Rijles in Maastricht en examentraining rond CBR Geusselt.' },
   { name: 'Meerssen', href: '/rijschool-meerssen/', text: 'Opgehaald en thuisgebracht in heel Meerssen.' },
   { name: 'Berg en Terblijt', href: '/rijschool-berg-en-terblijt/', text: 'Rijlessen vlak bij huis in Berg en Terblijt.' },
   { name: 'Sittard', href: '/rijschool-sittard/', text: 'Opgehaald en thuisgebracht in heel Sittard.' },

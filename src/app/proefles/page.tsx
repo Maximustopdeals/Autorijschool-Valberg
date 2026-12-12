@@ -16,7 +16,7 @@ export default function ProeflesPage() {
     <>
       <PageHero
         title="Gratis proefles aanvragen: ervaar het zelf"
-        intro="De beste manier om een rijschool te beoordelen is door het zelf te ervaren. Vraag vandaag een gratis en vrijblijvende proefles aan — je zit nergens aan vast."
+        intro="De beste manier om een rijschool te beoordelen is door het zelf te ervaren. Vraag vandaag een gratis en vrijblijvende proefles aan. Je zit nergens aan vast."
         crumbs={[{ label: 'Home', href: '/' }, { label: 'Gratis proefles' }]}
       />
 
@@ -41,10 +41,10 @@ export default function ProeflesPage() {
 
             <h2>Zo verloopt je proefles in Valkenburg</h2>
             <ul>
-              <li><strong>Stap 1 — Aanmelden.</strong> Vul het formulier in, bel {site.phone} of stuur een WhatsApp-bericht. Wij reageren binnen één werkdag.</li>
-              <li><strong>Stap 2 — Plannen.</strong> We plannen samen een moment dat jou uitkomt. Wij halen je thuis op, bij school of op je werk in Valkenburg en omgeving.</li>
-              <li><strong>Stap 3 — Rijden.</strong> Je stapt in en rijdt onder begeleiding je eerste meters. Nerveus? Geen probleem — wij houden het rustig en overzichtelijk.</li>
-              <li><strong>Stap 4 — Advies.</strong> Je ontvangt een persoonlijk lesadvies met een inschatting van het aantal lessen en een passend pakket.</li>
+              <li><strong>Stap 1: Aanmelden.</strong> Vul het formulier in, bel {site.phone} of stuur een WhatsApp-bericht. Wij reageren binnen één werkdag.</li>
+              <li><strong>Stap 2: Plannen.</strong> We plannen samen een moment dat jou uitkomt. Wij halen je thuis op, bij school of op je werk in Valkenburg en omgeving.</li>
+              <li><strong>Stap 3: Rijden.</strong> Je stapt in en rijdt onder begeleiding je eerste meters. Ben je nerveus? Geen probleem. Wij houden het rustig en overzichtelijk.</li>
+              <li><strong>Stap 4: Advies.</strong> Je ontvangt een persoonlijk lesadvies met een inschatting van het aantal lessen en een passend pakket.</li>
             </ul>
 
             <h2>Geen wachttijd: direct beginnen</h2>

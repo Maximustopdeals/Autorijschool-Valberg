@@ -17,7 +17,7 @@ export default function OverOnsPage() {
     <>
       <PageHero
         title="Over Autorijschool Valberg: een begrip in Valkenburg sinds 1979"
-        intro="Al meer dan 45 jaar leiden wij zelfverzekerde en verantwoordelijke bestuurders op — met een persoonlijke benadering, geduld en vakmanschap."
+        intro="Al meer dan 45 jaar leiden wij zelfverzekerde en verantwoordelijke bestuurders op. Dat doen we met een persoonlijke benadering, geduld en vakmanschap."
         crumbs={[{ label: 'Home', href: '/' }, { label: 'Over ons' }]}
       />
 
@@ -29,8 +29,8 @@ export default function OverOnsPage() {
               Autorijschool Valberg is een gevestigde naam in <strong>Valkenburg en omstreken</strong>.
               De rijschool is opgericht in {site.founded} en heeft sindsdien{' '}
               <strong>duizenden leerlingen</strong> geholpen om veilig de weg op te gaan en hun
-              rijbewijs te behalen. Generaties bestuurders uit het Geuldal leerden bij ons autorijden
-              — en dat vertrouwen nemen we serieus, elke les weer.
+              rijbewijs te behalen. Generaties bestuurders uit het Geuldal leerden bij ons autorijden.
+              Dat vertrouwen nemen we serieus, elke les weer.
             </p>
             <p>
               Wat ons al die jaren onderscheidt, is de combinatie van ervaring en persoonlijke
@@ -75,7 +75,7 @@ export default function OverOnsPage() {
             {[
               {
                 t: 'Toewijding aan veiligheid',
-                d: 'Wij hechten enorm veel waarde aan het veiligheidsbewustzijn van onze leerlingen. Wij leren je niet alleen examenrijden, maar verantwoordelijk rijden — voor nu en voor de rest van je leven.',
+                d: 'Wij hechten enorm veel waarde aan het veiligheidsbewustzijn van onze leerlingen. Wij leren je niet alleen examenrijden, maar ook verantwoordelijk rijden. Dat is belangrijk voor nu en voor de rest van je leven.',
               },
               {
                 t: 'Geduldige begeleiding',
@@ -96,7 +96,7 @@ export default function OverOnsPage() {
           <article className="prose-seo mt-14 max-w-none">
             <h2>Meer dan vier decennia vakmanschap</h2>
             <p>
-              In 45 jaar verandert er veel: de auto&apos;s, de verkeersregels, de exameneisen van het
+              In 45 jaar verandert er veel: de auto&apos;s, de verkeersregels en de exameneisen van het
               CBR. Wat nooit verandert, is onze missie: leerlingen opleiden tot bestuurders die
               veilig, zelfverzekerd en met plezier de weg op gaan. Die missie voeren we uit met
               moderne lesauto&apos;s, actuele lesmethodieken en bovenal met de rust en het geduld die

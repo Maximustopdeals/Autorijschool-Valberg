@@ -1,4 +1,4 @@
-// Centrale bedrijfs- en sitegegevens — op één plek aanpassen, overal bijgewerkt
+// Centrale bedrijfs- en sitegegevens. Op één plek aanpassen, overal bijgewerkt.
 export const site = {
   name: 'Autorijschool Valberg',
   domain: 'https://autorijschoolvalberg.nl',

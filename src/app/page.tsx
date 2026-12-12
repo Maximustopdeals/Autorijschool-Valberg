@@ -5,11 +5,12 @@ import { site } from '@/lib/site';
 import { services, geslaagden } from '@/lib/content';
 import ResponsiveImage from '@/components/ResponsiveImage';
 import CtaBand from '@/components/CtaBand';
+import FestiveNotice from '@/components/FestiveNotice';
 
 export const metadata: Metadata = {
   title: 'Autorijschool Valberg in Valkenburg | Rijlessen & Gratis Proefles',
   description:
-    'Autorijschool Valberg: dé rijschool in Valkenburg met 45+ jaar ervaring en een 5-sterrenbeoordeling. Persoonlijke rijlessen, vaste lage lesprijs en gratis proefles.',
+    'Autorijschool Valberg: dé rijschool in Valkenburg met 45+ jaar ervaring en een 5-sterrenbeoordeling. Persoonlijke rijlessen, vaste lesprijs en gratis proefles.',
   alternates: { canonical: '/' },
 };
 
@@ -17,7 +18,7 @@ const quickLinks = [
   {
     href: '/tarieven/',
     title: 'Tarieven & pakketten',
-    text: 'Losse lessen vanaf € 60,- en complete lespakketten vanaf € 1.650,- inclusief praktijkexamen. Gespreid betalen mogelijk.',
+    text: 'Losse lessen vanaf € 65,- en complete lespakketten vanaf € 1.850,- inclusief praktijkexamen. Gespreid betalen mogelijk.',
     link: 'Bekijk alle tarieven',
   },
   {
@@ -29,13 +30,13 @@ const quickLinks = [
   {
     href: '/faq/',
     title: 'Veelgestelde vragen',
-    text: 'Alles over de proefles, lespakketten, het examen bij het CBR en gespreid betalen — helder op een rij.',
+    text: 'Alles over de proefles, lespakketten, het examen bij het CBR en gespreid betalen. Helder op een rij.',
     link: 'Naar de FAQ',
   },
 ] as const;
 
 export default function HomePage() {
-  // Pak automatisch de 3 nieuwste geslaagden (nieuwste eerst).
+  // Pak automatisch de 3 nieuwste geslaagden, met de nieuwste eerst.
   // Nieuwe foto toevoegen? Voeg deze onderaan 'geslaagden' toe in content.ts.
   const featuredGeslaagden = [...geslaagden].reverse().slice(0, 3);
 
@@ -47,8 +48,8 @@ export default function HomePage() {
           <div className="fade-up">
             <p className="eyebrow">Rijschool in Valkenburg sinds {site.founded}</p>
             <h1 className="mt-4 text-4xl font-bold leading-[1.1] tracking-tight sm:text-5xl lg:text-[3.4rem]">
-              Autorijschool Valberg —{' '}
-              <span className="text-brand">de rijschool in Valkenburg</span>
+              Autorijschool Valberg
+              <span className="text-brand">: de rijschool in Valkenburg</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-8 text-slate-600">
               Rij in stijl. Leer met vertrouwen. Slaag snel. Bij Autorijschool Valberg leer je
@@ -70,7 +71,7 @@ export default function HomePage() {
               </li>
               <li className="flex items-center gap-2">
                 <svg className="h-5 w-5 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
-                Vaste lage lesprijs van € 60,-
+                Vaste lesprijs van € 65,-
               </li>
               <li className="flex items-center gap-2">
                 <svg className="h-5 w-5 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
@@ -95,6 +96,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* ============ FEESTDAGENBERICHT ============ */}
+      <FestiveNotice />
 
       {/* ============ DIENSTEN ============ */}
       <section className="py-16 sm:py-24" aria-labelledby="diensten-titel">
@@ -207,7 +211,7 @@ export default function HomePage() {
             </h2>
             <p className="mt-4 text-lg leading-8 text-slate-600">
               Al duizenden leerlingen haalden bij ons hun rijbewijs. Hieronder een greep uit onze
-              trotse geslaagden — jij kunt de volgende zijn.
+              trotse geslaagden. Jij kunt de volgende zijn.
             </p>
           </div>
 

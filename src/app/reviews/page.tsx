@@ -70,7 +70,7 @@ export default function ReviewsPage() {
                   ))}
                 </div>
                 <p className="mt-4 flex-1 leading-8 text-slate-600">&ldquo;{r.text}&rdquo;</p>
-                <footer className="mt-5 text-sm font-semibold text-slate-900">— {r.name}</footer>
+                <footer className="mt-5 text-sm font-semibold text-slate-900">{r.name}</footer>
               </blockquote>
             ))}
           </div>
@@ -87,7 +87,7 @@ export default function ReviewsPage() {
             </p>
             <p>
               Heb je bij ons gelest en wil je jouw ervaring delen? Wij stellen een review op ons
-              Google Bedrijfsprofiel enorm op prijs — zo help je toekomstige leerlingen bij het
+              Google Bedrijfsprofiel enorm op prijs. Zo help je toekomstige leerlingen bij het
               kiezen van een rijschool. Ben je nog geen leerling maar benieuwd geworden? Vraag dan
               een <Link href="/proefles/">gratis proefles</Link> aan en ervaar zelf waarom onze
               leerlingen zo tevreden zijn. Bekijk ook onze <Link href="/geslaagden/">geslaagden</Link>{' '}

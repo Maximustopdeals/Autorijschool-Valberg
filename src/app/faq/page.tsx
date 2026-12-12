@@ -27,7 +27,7 @@ export default function FaqPage() {
     <>
       <PageHero
         title="Veelgestelde vragen over rijlessen bij Valberg"
-        intro="Alles wat je wilt weten over rijlessen, tarieven, de proefles en het examen — helder beantwoord. Staat jouw vraag er niet bij? Neem gerust contact op."
+        intro="Alles wat je wilt weten over rijlessen, tarieven, de proefles en het examen. Helder beantwoord. Staat jouw vraag er niet bij? Neem gerust contact op."
         crumbs={[{ label: 'Home', href: '/' }, { label: 'Veelgestelde vragen' }]}
       />
 
@@ -52,9 +52,9 @@ export default function FaqPage() {
             </p>
             <p>
               Liever persoonlijk contact? Bel ons, stuur een WhatsApp-bericht of gebruik het{' '}
-              <Link href="/contact/">contactformulier</Link> — wij reageren binnen één werkdag. En de
-              snelste manier om al je vragen beantwoord te krijgen: boek een{' '}
-              <Link href="/proefles/">gratis proefles</Link>. Dan bespreken we alles aan de hand van
+              <Link href="/contact/">contactformulier</Link>. Wij reageren binnen één werkdag. En de
+              snelste manier om al je vragen beantwoord te krijgen, is door een{' '}
+              <Link href="/proefles/">gratis proefles</Link> te boeken. Dan bespreken we alles aan de hand van
               jouw situatie, terwijl je gelijk je eerste meters maakt in de lesauto.
             </p>
           </article>

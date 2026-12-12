@@ -5,9 +5,9 @@ import CtaBand from '@/components/CtaBand';
 import { packages } from '@/lib/content';
 
 export const metadata: Metadata = {
-  title: 'Tarieven & lespakketten | Rijschool Valkenburg vanaf € 60,-',
+  title: 'Tarieven & lespakketten | Rijschool Valkenburg vanaf € 65,-',
   description:
-    'Bekijk de tarieven van Autorijschool Valberg in Valkenburg: losse lessen € 60,- en complete lespakketten vanaf € 1.650,- + TTT inclusief praktijkexamen. Gespreid betalen mogelijk.',
+    'Bekijk de tarieven van Autorijschool Valberg in Valkenburg: losse lessen € 65,- en complete lespakketten vanaf € 1.850,- inclusief TTT en praktijkexamen. Gespreid betalen mogelijk.',
   alternates: { canonical: '/tarieven/' },
 };
 
@@ -16,7 +16,7 @@ export default function TarievenPage() {
     <>
       <PageHero
         title="Tarieven en lespakketten: duidelijk en zonder verrassingen"
-        intro="Bij Autorijschool Valberg betaal je een vaste, lage lesprijs en kies je een pakket dat past bij jouw tempo. Alle pakketten zijn inclusief TTT en praktijkexamen. Je weet dus precies waar je aan toe bent."
+        intro="Bij Autorijschool Valberg betaal je een vaste lesprijs en kies je een pakket dat past bij jouw tempo. Alle pakketten zijn inclusief TTT en praktijkexamen. Je weet dus precies waar je aan toe bent."
         crumbs={[{ label: 'Home', href: '/' }, { label: 'Tarieven' }]}
       />
 
@@ -61,20 +61,29 @@ export default function TarievenPage() {
             <p>
               De totale kosten van je rijbewijs hangen af van het aantal lessen dat je nodig hebt.
               Bij <strong>Autorijschool Valberg</strong> betaal je voor een losse les van 60 minuten
-              een vaste lage prijs van <strong>€ 60,-</strong>. Kies je voor een pakket, dan profiteer
-              je van een voordeliger tarief én is het CBR praktijkexamen al inbegrepen. Zo kom je
-              achteraf nooit voor onverwachte kosten te staan.
+              een vaste prijs van <strong>€ 65,-</strong>. Kies je voor een pakket, dan profiteer
+              je van een voordeliger tarief én zijn de tussentijdse toets (TTT) en het CBR-praktijkexamen
+              al inbegrepen. Zo kom je achteraf niet voor onverwachte kosten te staan.
             </p>
             <p>
-              Het <strong>Basis Pakket (€ 1.650,-)</strong> met 20 lessen is geschikt voor leerlingen
+              Het <strong>Basis Pakket (€ 1.850,-)</strong> met 20 lessen is geschikt voor leerlingen
               die snel leren en al enig verkeersinzicht hebben. Het{' '}
-              <strong>Standaard Pakket (€ 2.225,-)</strong> met 30 lessen is verreweg het meest
+              <strong>Standaard Pakket (€ 2.450,-)</strong> met 30 lessen is verreweg het meest
               gekozen: het sluit aan bij het landelijke gemiddelde en biedt voldoende ruimte om alle
               vaardigheden grondig te oefenen. Wil je maximale zekerheid of verwacht je meer tijd
-              nodig te hebben, dan is het <strong>Premium Pakket (€ 2.750,-)</strong> met 40 lessen de
+              nodig te hebben, dan is het <strong>Premium Pakket (€ 2.975,-)</strong> met 40 lessen de
               beste keuze. Twijfel je welk pakket bij jou past? Tijdens de{' '}
               <Link href="/proefles/">gratis proefles</Link> krijg je een eerlijk en persoonlijk advies.
             </p>
+
+            <div className="my-8 rounded-xl border border-brand/20 bg-brand/5 p-5 sm:p-6">
+              <h2 className="!mt-0">Overgangsregeling per 1 januari 2027</h2>
+              <p className="!mb-0">
+                Heb je je vóór 1 januari 2027 aangemeld voor een lespakket? Dan blijft voor jou de
+                oude, bij aanmelding afgesproken pakketprijs gelden. De nieuwe tarieven gelden voor
+                aanmeldingen vanaf 1 januari 2027.
+              </p>
+            </div>
 
             <h2>Gespreid betalen? Dat kan.</h2>
             <p>
@@ -82,7 +91,7 @@ export default function TarievenPage() {
               liever spreidt. Daarom bieden wij de mogelijkheid om je lespakket{' '}
               <strong>in termijnen te betalen</strong>. Je start direct met lessen en betaalt in
               overzichtelijke delen, afgestemd op jouw situatie. Vraag tijdens je proefles of via het{' '}
-              <Link href="/contact/">contactformulier</Link> naar de mogelijkheden — wij denken graag
+              <Link href="/contact/">contactformulier</Link> naar de mogelijkheden. Wij denken graag
               met je mee.
             </p>
 
@@ -90,10 +99,10 @@ export default function TarievenPage() {
             <p>
               Wij geloven dat kwalitatief goed rijonderwijs betaalbaar moet blijven. Door efficiënt
               te plannen, met een vaste instructeur te werken en lessen doelgericht op te bouwen,
-              houden we onze kosten laag — en dat voordeel geven we aan jou door. Bovendien bespaar
-              je met onze doelgerichte methode op het totaal: wie gestructureerd en regelmatig lest,
-              heeft doorgaans <strong>minder lessen nodig</strong> om examenklaar te zijn. Zo bespaar
-              je niet alleen tijd, maar ook geld.
+              houden we onze kosten beheersbaar. Bovendien bespaar je met onze doelgerichte methode
+              op het totaal: wie gestructureerd en regelmatig lest, heeft doorgaans{' '}
+              <strong>minder lessen nodig</strong> om examenklaar te zijn. Zo bespaar je niet alleen
+              tijd, maar ook geld.
             </p>
 
             <h2>Bijkomende kosten: theorie- en praktijkexamen</h2>
@@ -110,12 +119,12 @@ export default function TarievenPage() {
             <h2>Kwaliteit boven de laagste prijs</h2>
             <p>
               Vergelijk je rijscholen op prijs? Let dan vooral op wat je voor die prijs krijgt. Bij
-              Valberg lessen leerlingen één-op-één van een instructeur met ruim 45 jaar ervaring, in
+              Valberg krijg je één-op-één rijles van een instructeur met ruim 45 jaar ervaring, in
               een moderne lesauto, met een persoonlijk lesplan en training in het echte examengebied.
               Onze leerlingen beoordelen ons met{' '}
               <Link href="/reviews/">vijf sterren op Google</Link> en een groot deel slaagt in één
-              keer — kijk maar bij onze <Link href="/geslaagden/">geslaagden</Link>. Dat is waar je
-              uiteindelijk in investeert: een rijbewijs dat je snel, veilig en met plezier haalt.
+              keer. Kijk maar bij onze <Link href="/geslaagden/">geslaagden</Link>. Dat is waar je
+              uiteindelijk in investeert: een rijbewijs dat je veilig en met vertrouwen haalt.
             </p>
           </article>
         </div>

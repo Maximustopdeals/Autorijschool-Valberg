@@ -16,7 +16,7 @@ export default function TheoriePage() {
     <>
       <PageHero
         title="Theorie-examen en CBR examenbegeleiding"
-        intro="Van het halen van je theorie tot het praktijkexamen bij het CBR in Maastricht: wij begeleiden je bij elke stap — met praktijkgerichte tips, examensimulaties en stressmanagement."
+        intro="Van het halen van je theorie tot het praktijkexamen bij het CBR in Maastricht: wij begeleiden je bij elke stap. Met praktijkgerichte tips, examensimulaties en stressmanagement."
         crumbs={[{ label: 'Home', href: '/' }, { label: 'Theorie & examen' }]}
       />
 
@@ -28,7 +28,7 @@ export default function TheoriePage() {
               Voordat je praktijkexamen mag doen, moet je in het bezit zijn van een geldig
               theoriecertificaat. Het theorie-examen bij het CBR bestaat uit vragen over
               verkeersregels, verkeersinzicht en gevaarherkenning. Veel leerlingen onderschatten het
-              examen — en dat zie je terug in de landelijke slagingspercentages. Bij{' '}
+              examen. Dat zie je terug in de landelijke slagingspercentages. Bij{' '}
               <strong>Autorijschool Valberg</strong> nemen we de theorie serieus, want een goede
               theoretische basis maakt je niet alleen een betere examenkandidaat, maar vooral een
               veiligere bestuurder.
@@ -45,13 +45,25 @@ export default function TheoriePage() {
 
             <h2>Zo bereiden wij je voor op het theorie-examen</h2>
             <ul>
-              <li><strong>Persoonlijke studieplanning</strong> — afgestemd op je examendatum en je leertempo.</li>
-              <li><strong>Uitleg tijdens de rijles</strong> — verkeerssituaties die we tegenkomen, bespreken we direct met de bijbehorende theorie.</li>
-              <li><strong>Gevaarherkenning trainen</strong> — het onderdeel waar de meeste leerlingen op zakken, oefenen we gericht.</li>
-              <li><strong>Examen reserveren</strong> — machtig ons via &quot;Aanmelden mijn CBR&quot; en wij plannen je theorie-examen voor je in.</li>
+              <li>
+                <strong>Persoonlijke studieplanning:</strong> afgestemd op je examendatum en je
+                leertempo.
+              </li>
+              <li>
+                <strong>Uitleg tijdens de rijles:</strong> verkeerssituaties die we tegenkomen,
+                bespreken we direct met de bijbehorende theorie.
+              </li>
+              <li>
+                <strong>Gevaarherkenning trainen:</strong> het onderdeel waar de meeste leerlingen
+                op zakken, oefenen we gericht.
+              </li>
+              <li>
+                <strong>Examen reserveren:</strong> machtig ons via &quot;Aanmelden mijn CBR&quot; en wij
+                plannen je theorie-examen voor je in.
+              </li>
             </ul>
 
-            <h2>Rijexamen begeleiding bij het CBR in Maastricht</h2>
+            <h2>Rijexamenbegeleiding bij het CBR in Maastricht</h2>
             <p>
               Het praktijkexamen doen onze leerlingen bij het{' '}
               <strong>CBR-examencentrum in Maastricht (Geusselt)</strong>. In de weken voor je examen
@@ -65,12 +77,13 @@ export default function TheoriePage() {
 
             <h2>Omgaan met examenstress</h2>
             <p>
-              Zenuwen voor het examen zijn normaal — maar ze hoeven je niet in de weg te zitten.
-              Wij besteden daarom expliciet aandacht aan <strong>stressmanagement</strong>: ademhalingstechnieken,
-              mentale voorbereiding en een realistisch beeld van wat de examinator van je verwacht.
-              Omdat je tijdens de lessen al meerdere keren een gesimuleerd examen hebt gereden, voelt
-              het echte examen als &quot;nog een les&quot;. Dat geeft rust, en die rust zie je terug in het
-              resultaat van onze <Link href="/geslaagden/">geslaagde leerlingen</Link>.
+              Zenuwen voor het examen zijn normaal, maar ze hoeven je niet in de weg te zitten.
+              Wij besteden daarom expliciet aandacht aan <strong>stressmanagement</strong>, met
+              ademhalingstechnieken, mentale voorbereiding en een realistisch beeld van wat de
+              examinator van je verwacht. Omdat je tijdens de lessen al meerdere keren een
+              gesimuleerd examen hebt gereden, voelt het echte examen als &quot;nog een les&quot;. Dat
+              geeft rust. Die rust zie je terug in het resultaat van onze{' '}
+              <Link href="/geslaagden/">geslaagde leerlingen</Link>.
             </p>
 
             <h2>Van aanmelding tot examen: wij regelen het</h2>
@@ -79,8 +92,8 @@ export default function TheoriePage() {
               gezondheidsverklaring, de machtiging van je rijschool, het reserveren van theorie- en
               praktijkexamen en eventueel een tussentijdse toets. Wij nemen je dit volledig uit
               handen. Machtig ons eenvoudig met je DigiD via de knop{' '}
-              <strong>&quot;Aanmelden mijn CBR&quot;</strong> in het menu, en wij zorgen voor de planning
-              en reserveringen. Heb je vragen over het traject? Bekijk de{' '}
+              <strong>&quot;Aanmelden mijn CBR&quot;</strong> in het menu. Wij zorgen vervolgens voor de
+              planning en reserveringen. Heb je vragen over het traject? Bekijk de{' '}
               <Link href="/faq/">veelgestelde vragen</Link> of{' '}
               <Link href="/contact/">neem contact met ons op</Link>. Start je liever meteen? Vraag
               dan een <Link href="/proefles/">gratis proefles</Link> aan.

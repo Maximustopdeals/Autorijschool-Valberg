@@ -50,7 +50,7 @@ export default function PrivacyPage() {
           <p>
             Wij bewaren je persoonsgegevens niet langer dan noodzakelijk. Correspondentie naar
             aanleiding van een contact- of proeflesaanvraag bewaren wij maximaal twee jaar na het
-            laatste contact, tenzij je leerling bij ons wordt — dan gelden de wettelijke
+            laatste contact, tenzij je leerling bij ons wordt. In dat geval gelden de wettelijke
             bewaartermijnen voor onze leerlingenadministratie.
           </p>
 

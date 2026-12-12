@@ -33,7 +33,7 @@ export default function GeslaagdenCarousel() {
 
   return (
     <div className="relative">
-      {/* Track met foto's — nieuwste eerst */}
+      {/* Track met foto's: nieuwste eerst */}
       <div
         ref={trackRef}
         className="flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"

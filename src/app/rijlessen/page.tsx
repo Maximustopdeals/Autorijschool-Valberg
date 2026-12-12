@@ -8,7 +8,7 @@ import { packages } from '@/lib/content';
 export const metadata: Metadata = {
   title: 'Autorijlessen in Valkenburg | Persoonlijke rijlessen op maat',
   description:
-    'Autorijlessen in Valkenburg bij Autorijschool Valberg: persoonlijke begeleiding, vaste instructeur, moderne lesauto en examen training bij CBR Maastricht. Vraag een gratis proefles aan.',
+    'Autorijlessen in Valkenburg bij Autorijschool Valberg: persoonlijke begeleiding, vaste instructeur, moderne lesauto en examentraining bij CBR Maastricht. Vraag een gratis proefles aan.',
   alternates: { canonical: '/rijlessen/' },
 };
 
@@ -40,7 +40,7 @@ export default function RijlessenPage() {
               vier decennia ervaring meebrengt en precies weet hoe hij rust en structuur in de
               lessen houdt. Ook als je faalangst hebt of eerder een minder prettige ervaring bij een
               andere rijschool hebt gehad, ben je bij ons aan het juiste adres. We bouwen de lessen
-              rustig op en leggen alles stap voor stap rustig uit.
+              rustig op en leggen alles stap voor stap uit.
             </p>
 
             <h2>Hoe ziet een rijles bij Valberg eruit?</h2>
@@ -53,10 +53,22 @@ export default function RijlessenPage() {
               weet je altijd waar je staat en wat de volgende stap is.
             </p>
             <ul>
-              <li><strong>Praktijklessen</strong> — volledig één-op-één, met persoonlijke feedback tijdens en na elke rit.</li>
-              <li><strong>Theorieondersteuning</strong> — wij helpen je ook bij het halen van je <Link href="/theorie/">theorie-examen</Link>, het fundament van veilig rijden.</li>
-              <li><strong>Examenvoorbereiding</strong> — gerichte training in het examengebied van het CBR in Maastricht, inclusief examensimulaties.</li>
-              <li><strong>Haal- en brengservice</strong> — wij halen je op in Valkenburg, Maastricht, Meerssen, Berg en Terblijt en omstreken.</li>
+              <li>
+                <strong>Praktijklessen:</strong> volledig één-op-één, met persoonlijke feedback
+                tijdens en na elke rit.
+              </li>
+              <li>
+                <strong>Theorieondersteuning:</strong> wij helpen je ook bij het halen van je{' '}
+                <Link href="/theorie/">theorie-examen</Link>, het fundament van veilig rijden.
+              </li>
+              <li>
+                <strong>Examenvoorbereiding:</strong> gerichte training in het examengebied van het
+                CBR in Maastricht, inclusief examensimulaties.
+              </li>
+              <li>
+                <strong>Haal- en brengservice:</strong> wij halen je op in Valkenburg, Maastricht,
+                Meerssen, Berg en Terblijt en omstreken.
+              </li>
             </ul>
 
             <h2>Meerdere lessen per week = sneller slagen</h2>
@@ -65,9 +77,10 @@ export default function RijlessenPage() {
               per week. Wie verspreid les volgt, verliest aan het begin van elke les kostbare tijd
               met het oppakken van de vorige lesstof. Door vaker te lessen blijft de stof beter
               hangen, ontwikkel je sneller routines en ben je eerder klaar voor het praktijkexamen.
-              Uiteindelijk heb je dan vaak minder lessen nodig — en dat scheelt in de totale
-              kosten van je rijbewijs. Bekijk onze <Link href="/tarieven/">lespakketten en
-              tarieven</Link> om te zien welk pakket het beste bij jouw planning past.
+              Uiteindelijk heb je dan vaak minder lessen nodig. Dat scheelt in de totale kosten
+              van je rijbewijs. Bekijk onze{' '}
+              <Link href="/tarieven/">lespakketten en tarieven</Link> om te zien welk pakket het
+              beste bij jouw planning past.
             </p>
 
             <h2>Examengericht lessen in het CBR-gebied Maastricht</h2>
@@ -77,7 +90,7 @@ export default function RijlessenPage() {
               Maastricht, zodat je de examenroutes, rotondes, invoegstroken en bijzondere
               kruispunten al goed kent. We oefenen onder meer op het navigeren in onbekend gebied,
               het zelfstandig uitvoeren van bijzondere verrichtingen en het omgaan met
-              examenstress. Zo ga je met vertrouwen je examen in — en dat zie je terug in onze{' '}
+              examenstress. Zo ga je met vertrouwen je examen in. Dat zie je terug in onze{' '}
               <Link href="/geslaagden/">lange rij geslaagden</Link>.
             </p>
 
@@ -88,7 +101,7 @@ export default function RijlessenPage() {
               die het autorijden later in het leven oppakken. Heb je al een rijbewijs maar wil je
               je rijvaardigheid verbeteren? Kijk dan eens bij onze{' '}
               <Link href="/opfriscursus/">opfriscursus</Link>. En ben je benieuwd wat leerlingen
-              over ons zeggen? Lees dan de <Link href="/reviews/">reviews op Google</Link> — daar
+              over ons zeggen? Lees dan de <Link href="/reviews/">reviews op Google</Link>. Daar
               worden we beoordeeld met vijf sterren.
             </p>
             <p>
@@ -96,7 +109,7 @@ export default function RijlessenPage() {
               <Link href="/proefles/">gratis proefles</Link> aan of{' '}
               <Link href="/contact/">neem contact met ons op</Link> voor een vrijblijvend advies.
               Je kunt ook direct je <strong>opleider machtigen bij het CBR</strong> via de knop
-              &quot;Aanmelden mijn CBR&quot; in het menu — dan kunnen wij straks direct je examens voor
+              &quot;Aanmelden mijn CBR&quot; in het menu. Dan kunnen wij straks direct je examens voor
               je reserveren.
             </p>
           </article>

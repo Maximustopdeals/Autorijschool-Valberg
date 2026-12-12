@@ -5,7 +5,7 @@ import ContactForm from '@/components/ContactForm';
 import { site } from '@/lib/site';
 
 export const metadata: Metadata = {
-  title: 'Contact | Autorijschool Valberg Valkenburg — 06-21 11 75 59',
+  title: 'Contact | Autorijschool Valberg Valkenburg | 06-21 11 75 59',
   description:
     'Neem contact op met Autorijschool Valberg in Valkenburg. Bel 06-21 11 75 59, stuur een WhatsApp of gebruik het contactformulier. Reactie binnen één werkdag.',
   alternates: { canonical: '/contact/' },
@@ -16,7 +16,7 @@ export default function ContactPage() {
     <>
       <PageHero
         title="Neem contact op met Autorijschool Valberg"
-        intro="Vraag over rijlessen, tarieven of de gratis proefles? Bel, WhatsApp of mail ons — wij reageren uiterlijk binnen één werkdag."
+        intro="Vraag over rijlessen, tarieven of de gratis proefles? Bel, WhatsApp of mail ons. Wij reageren uiterlijk binnen één werkdag."
         crumbs={[{ label: 'Home', href: '/' }, { label: 'Contact' }]}
       />
 
