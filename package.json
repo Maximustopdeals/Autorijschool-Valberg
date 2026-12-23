@@ -8,22 +8,22 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "next": "16.5.0",
-    "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@next/eslint-plugin-next": "^16.5.0",
+    "@next/eslint-plugin-next": "^16.5.3",
     "@types/node": "^24",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "autoprefixer": "^10.4.21",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "postcss": "^8.5.4",
+    "postcss": "^8.5.35",
     "tailwindcss": "^3.4.17",
     "typescript": "5.9.3",
-    "typescript-eslint": "^8.74.0"
+    "typescript-eslint": "^8.76.0"
   },
   "engines": {
     "node": "24.x"
